@@ -1,0 +1,109 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f8ff; /* Azul Bebê bem clarinho para o fundo */
+    color: #333; /* Cinza escuro para leitura */
+    line-height: 1.6;
+}
+
+/* Menu Superior */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #4a4a4a; /* Cinza */
+    padding: 1rem 5%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #ff4d4d; /* Vermelho para destaque */
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #add8e6; /* Azul Bebê no hover */
+}
+
+/* Seções */
+.section {
+    padding: 80px 10%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.bg-gray { background-color: #e0e0e0; } /* Cinza claro */
+
+h1 { font-size: 2.5rem; color: #b30000; margin-bottom: 1rem; } /* Vermelho escuro */
+h2 { font-size: 2rem; color: #4a4a4a; margin-bottom: 2rem; }
+
+/* Cards (Pilares) */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border-bottom: 5px solid #ff4d4d; /* Detalhe em Vermelho */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Botão Interativo */
+#btnInterativo {
+    background-color: #ff4d4d; /* Vermelho */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 20px;
+}
+
+.hidden { display: none; }
+
+.show {
+    display: block;
+    margin-top: 20px;
+    padding: 15px;
+    background: #add8e6; /* Azul Bebê */
+    border-radius: 5px;
+}
+
+/* Responsividade para Celular */
+@media (max-width: 768px) {
+    .nav-links { display: none; } /* Esconde menu no celular para simplificar */
+    h1 { font-size: 1.8rem; }
+    .section { padding: 60px 5%; }
+}
