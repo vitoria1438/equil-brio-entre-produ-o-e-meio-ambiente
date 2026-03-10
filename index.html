@@ -2,70 +2,242 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <!-- Isso aqui faz o site se adaptar a telas pequenas (celular) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Equilíbrio: Produção e Meio Ambiente</title>
+    <!-- Ligando o CSS com o HTML -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <nav class="navbar">
-        <div class="logo">BioEcon</div>
-        <ul class="nav-links">
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#pilares">Pilares</a></li>
-            <li><a href="#futuro">Futuro</a></li>
-            <li><a href="#contato">Conclusão</a></li>
-        </ul>
-    </nav>
-
-    <header id="inicio" class="section hero">
-        <h1>O Equilíbrio entre Produção e Meio Ambiente [cite: 1]</h1>
-        <p class="subtitle">Uma visão estratégica para a nova geração [cite: 2]</p>
-        <button id="btnInterativo">Por que falar disso agora? [cite: 3]</button>
-        <div id="mensagemOculta" class="hidden">
-            <p>"O modelo extrair-produzir-descartar chegou ao limite. O crescimento só faz sentido com um ecossistema vivo." [cite: 4]</p>
+    <!-- CABEÇALHO DO SITE - É o menu no topo -->
+    <header>
+        <div class="logo">
+            <!-- Logo do site -->
+            <h1>🌱 Equilíbrio Sustentável</h1>
         </div>
+        <!-- Menu de navegação -->
+        <nav>
+            <ul class="menu">
+                <li><a href="#home" class="active">Início</a></li>
+                <li><a href="#problema">Problema</a></li>
+                <li><a href="#solucoes">Soluções</a></li>
+                <li><a href="#acoes">Ações</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <section id="pilares" class="section">
-        <h2>Pilares da Sustentabilidade Produtiva [cite: 6]</h2>
-        <div class="cards-container">
-            <div class="card">
-                <h3>Economia Circular [cite: 14]</h3>
-                <p>Transformar resíduo de uma indústria em matéria-prima para outra. [cite: 7]</p>
+    <!-- CONTEÚDO PRINCIPAL DO SITE -->
+    <main>
+        <!-- SLIDE 1: PÁGINA INICIAL -->
+        <section id="home" class="slide">
+            <div class="container">
+                <div class="conteudo-slide">
+                    <!-- Título principal -->
+                    <h2 class="titulo">Equilíbrio entre <span class="destaque-vermelho">Produção</span> e <span class="destaque-azul">Meio Ambiente</span></h2>
+                    
+                    <!-- Subtítulo -->
+                    <h3>Como podemos crescer sem destruir nosso planeta?</h3>
+                    
+                    <!-- Lista de bullets points -->
+                    <ul class="lista-destaques">
+                        <li>🏭 A indústria precisa produzir</li>
+                        <li>🌍 O planeta precisa sobreviver</li>
+                        <li>⚖️ O equilíbrio é a chave</li>
+                        <li>💡 Inovação e sustentabilidade</li>
+                    </ul>
+                    
+                    <!-- IMAGEM ILUSTRATIVA -->
+                    <div class="imagem-container">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Mão segurando planta e engrenagens" 
+                             class="imagem-slide">
+                        <p class="legenda">Fonte: Unsplash - Imagem ilustrativa</p>
+                    </div>
+                </div>
             </div>
-            <div class="card">
-                <h3>Consumo Consciente [cite: 8]</h3>
-                <p>O poder está na mão do consumidor ao escolher marcas éticas. [cite: 9]</p>
-            </div>
-            <div class="card">
-                <h3>Energias Limpas [cite: 10]</h3>
-                <p>Transição para solar, eólica e hidrogênio verde. [cite: 11]</p>
-            </div>
-            <div class="card">
-                <h3>Tecnologia Regenerativa [cite: 12]</h3>
-                <p>Inovações que limpam o ar e a água enquanto operam. [cite: 13]</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="futuro" class="section bg-gray">
-        <h2>Como chegamos lá? [cite: 15]</h2>
-        <div class="content-box">
-            <p><strong>Ponto Chave:</strong> Aprender a produzir com inteligência biológica. [cite: 5]</p>
-            <ul>
-                <li>Incentivos para empresas que poluem menos. [cite: 16]</li>
-                <li>Leis que punam quem ignora o futuro. [cite: 16]</li>
-                <li>Equilíbrio entre PIB e Biodiversidade. [cite: 17]</li>
-            </ul>
-        </div>
-    </section>
+        <!-- SLIDE 2: O PROBLEMA -->
+        <section id="problema" class="slide">
+            <div class="container">
+                <div class="conteudo-slide">
+                    <!-- Título -->
+                    <h2 class="titulo">O <span class="destaque-vermelho">Problema</span> Atual</h2>
+                    
+                    <!-- Subtítulo -->
+                    <h3>Os desafios que enfrentamos</h3>
+                    
+                    <!-- Cards com informações (mais bonito que bullets simples) -->
+                    <div class="cards-container">
+                        <div class="card" id="card1">
+                            <h4>🌋 Poluição Industrial</h4>
+                            <p>Fábricas emitem gases poluentes e resíduos tóxicos</p>
+                            <ul class="card-lista">
+                                <li>CO₂ na atmosfera</li>
+                                <li>Resíduos químicos</li>
+                                <li>Contaminação da água</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card" id="card2">
+                            <h4>🏭 Produção Excessiva</h4>
+                            <p>Consumo desenfreado de recursos naturais</p>
+                            <ul class="card-lista">
+                                <li>Desmatamento</li>
+                                <li>Esgotamento do solo</li>
+                                <li>Extinção de espécies</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card" id="card3">
+                            <h4>⚠️ Consequências</h4>
+                            <p>Efeitos que já estamos sentindo</p>
+                            <ul class="card-lista">
+                                <li>Aquecimento global</li>
+                                <li>Chuvas ácidas</li>
+                                <li>Desastres ambientais</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- IMAGEM ILUSTRATIVA -->
+                    <div class="imagem-container">
+                        <img src="https://images.unsplash.com/photo-1611273426858-450d8e3c9f67?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Fábrica poluindo" 
+                             class="imagem-slide">
+                        <p class="legenda">Fonte: Unsplash - Imagem ilustrativa</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <footer id="contato" class="section footer">
-        <h2>OBRIGADA PELA ATENÇÃO [cite: 18]</h2>
-        <p>Trabalho Escolar - 2º Ano do Ensino Médio</p>
-    </footer >
+        <!-- SLIDE 3: SOLUÇÕES -->
+        <section id="solucoes" class="slide">
+            <div class="container">
+                <div class="conteudo-slide">
+                    <!-- Título -->
+                    <h2 class="titulo"><span class="destaque-azul">Soluções</span> Sustentáveis</h2>
+                    
+                    <!-- Subtítulo -->
+                    <h3>Caminhos para um futuro melhor</h3>
+                    
+                    <!-- Lista de soluções com ícones -->
+                    <div class="solucoes-lista">
+                        <div class="solucao-item">
+                            <div class="solucao-icon">🌞</div>
+                            <div class="solucao-texto">
+                                <h4>Energia Limpa</h4>
+                                <p>Substituir combustíveis fósseis por energia solar, eólica e biomassa</p>
+                            </div>
+                        </div>
+                        
+                        <div class="solucao-item">
+                            <div class="solucao-icon">♻️</div>
+                            <div class="solucao-texto">
+                                <h4>Economia Circular</h4>
+                                <p>Reutilizar, reciclar e reduzir o consumo de matérias-primas</p>
+                            </div>
+                        </div>
+                        
+                        <div class="solucao-item">
+                            <div class="solucao-icon">🌳</div>
+                            <div class="solucao-texto">
+                                <h4>Compensação Ambiental</h4>
+                                <p>Plantar árvores e recuperar áreas degradadas</p>
+                            </div>
+                        </div>
+                        
+                        <div class="solucao-item">
+                            <div class="solucao-icon">🔬</div>
+                            <div class="solucao-texto">
+                                <h4>Tecnologia Verde</h4>
+                                <p>Investir em pesquisa para processos produtivos mais limpos</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- IMAGEM ILUSTRATIVA -->
+                    <div class="imagem-container">
+                        <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Painéis solares" 
+                             class="imagem-slide">
+                        <p class="legenda">Fonte: Unsplash - Energia solar</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- SLIDE 4: AÇÕES PRÁTICAS -->
+        <section id="acoes" class="slide">
+            <div class="container">
+                <div class="conteudo-slide">
+                    <!-- Título -->
+                    <h2 class="titulo">O que podemos <span class="destaque-vermelho">fazer</span>?</h2>
+                    
+                    <!-- Subtítulo -->
+                    <h3>Ações individuais e coletivas</h3>
+                    
+                    <!-- Tabela de ações -->
+                    <div class="tabela-acoes">
+                        <div class="tabela-cabecalho">
+                            <div class="coluna-acao">Ação</div>
+                            <div class="coluna-impacto">Impacto</div>
+                            <div class="coluna-dificuldade">Dificuldade</div>
+                        </div>
+                        
+                        <div class="tabela-linha" onclick="mostrarMensagem('Reciclar')">
+                            <div class="coluna-acao">Reciclar o lixo</div>
+                            <div class="coluna-impacto">Alto</div>
+                            <div class="coluna-dificuldade">Fácil</div>
+                        </div>
+                        
+                        <div class="tabela-linha" onclick="mostrarMensagem('Economizar Água')">
+                            <div class="coluna-acao">Economizar água</div>
+                            <div class="coluna-impacto">Médio</div>
+                            <div class="coluna-dificuldade">Fácil</div>
+                        </div>
+                        
+                        <div class="tabela-linha" onclick="mostrarMensagem('Usar Transporte Público')">
+                            <div class="coluna-acao">Usar transporte público</div>
+                            <div class="coluna-impacto">Alto</div>
+                            <div class="coluna-dificuldade">Médio</div>
+                        </div>
+                        
+                        <div class="tabela-linha" onclick="mostrarMensagem('Cobrar Empresas')">
+                            <div class="coluna-acao">Cobrar empresas poluentes</div>
+                            <div class="coluna-impacto">Muito Alto</div>
+                            <div class="coluna-dificuldade">Difícil</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Botão interativo (JavaScript) -->
+                    <button id="botao-mensagem" class="botao-interativo">
+                        Clique aqui para uma dica sustentável!
+                    </button>
+                    
+                    <!-- Área onde vai aparecer a mensagem do JavaScript -->
+                    <div id="area-mensagem" class="area-mensagem"></div>
+                    
+                    <!-- IMAGEM ILUSTRATIVA -->
+                    <div class="imagem-container">
+                        <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Pessoas plantando árvores" 
+                             class="imagem-slide">
+                        <p class="legenda">Fonte: Unsplash - Ação voluntária</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ DO SITE -->
+    <footer>
+        <p>Trabalho Escolar - 2º Ano Ensino Médio</p>
+        <p>Tema: Equilíbrio entre Produção e Meio Ambiente</p>
+        <p>© 2024 - Todos os direitos reservados</p>
+    </footer>
+
+    <!-- Ligando o JavaScript com o HTML -->
     <script src="script.js"></script>
 </body>
 </html>
